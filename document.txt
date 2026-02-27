@@ -1,0 +1,6 @@
+Depandentics install
+=> mongoose mongodb bgryptjs axios  
+
+mongoDB:
+username: 12biswasdipu_db_user
+password: aDo6HUXdo4p9hkXO
